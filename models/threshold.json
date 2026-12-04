@@ -1,0 +1,11 @@
+{
+  "threshold_percentile": 95.0,
+  "final_threshold": 0.8447113633155823,
+  "validation_percentile_thresholds": {
+    "95th": 0.8447113633155823,
+    "97th": 0.9748294353485107,
+    "99th": 2.0208280086517334
+  },
+  "error_metric": "mean_squared_error",
+  "basis": "normal validation reconstruction errors"
+}

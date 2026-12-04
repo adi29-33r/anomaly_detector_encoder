@@ -1,0 +1,27 @@
+{
+  "random_seed": 42,
+  "sensor_features": [
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "target_column": "Machine failure",
+  "excluded_columns": [
+    "UDI",
+    "Product ID",
+    "Type",
+    "TWF",
+    "HDF",
+    "PWF",
+    "OSF",
+    "RNF"
+  ],
+  "scaler_fit": "normal training observations only",
+  "train_count": 6762,
+  "validation_count": 1449,
+  "test_normal_count": 1450,
+  "test_failure_count": 339,
+  "test_total_count": 1789
+}
